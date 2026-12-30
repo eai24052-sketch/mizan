@@ -1,0 +1,18 @@
+/* A treasury at night: aubergine and coins */
+:root { --theme: #24102F; --bg: #24102F; --fg: #F7ECF5; --accent: #F5B83D; --on-accent: #24102F; --panel: #361A45; --line: #5B3A6B; --radius: .7rem; --font: "Almarai", Tahoma, sans-serif; --display: var(--font); }
+main { max-width: 80rem; margin: 0 auto; padding: 1.5rem 1.25rem; }
+.intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 2.5rem; } h1 { font-size: clamp(4rem, 12vw, 8rem); font-weight: 800; line-height: 1.4; color: var(--accent); } .lead { flex: 1 1 18rem; font-size: clamp(1.2rem, 2.4vw, 1.6rem); text-wrap: balance; }
+.flow { position: relative; display: grid; grid-template-columns: 1fr 17rem; height: 36rem; } .flow canvas { width: 100%; height: 100%; min-width: 0; }
+.sectors { display: flex; flex-direction: column; gap: 5px; } .sectors button { flex: var(--n) 1 0; min-height: 2.9rem; display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: 0 1rem; border: 0; border-right: 9px solid var(--c); border-radius: .3rem; background: var(--panel); text-align: start; line-height: 1.35; transition: .25s; }
+.sectors button:hover, .sectors [aria-pressed=true] { background: #532B69; padding-right: 1.6rem; } .sectors b { font-weight: 700; }
+.projects { padding: 2.5rem 0; min-height: 22rem; } h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; margin-bottom: 1rem; }
+.list { display: grid; gap: 1rem; margin-bottom: 1.2rem; } .project { display: grid; gap: .5rem; padding: 1.2rem 1.4rem; border-radius: var(--radius); background: var(--panel); } .project header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; font-size: 1.15rem; }
+.bar { display: grid; grid-template-columns: 5.500rem 1fr 3.500rem; align-items: center; gap: .8rem; font-size: .98rem; } .bar i { display: block; height: .8rem; border-radius: 0 4px 4px 0; background: linear-gradient(to left, var(--k) var(--p), #4B2A5C var(--p)); }
+.flag { font-weight: 700; } .high .flag { color: #FF9C8A; } .watch .flag { color: #F5B83D; } .fine .flag { color: #8FE0B0; }
+.vote { display: grid; gap: 2rem; padding: 2.5rem 0; } .credits { margin-top: 1rem; font-size: 1.3rem; font-weight: 700; }
+.row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .3rem 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); min-height: 5rem; } .row > span { font-size: 1.15rem; font-weight: 700; }
+.pick { display: flex; align-items: center; gap: .8rem; } .pick button { width: 2.6rem; height: 2.6rem; border: 2px solid var(--accent); border-radius: 50%; background: none; font-size: 1.4rem; line-height: 1; } .pick button:hover:not(:disabled) { background: var(--accent); color: var(--on-accent); }
+.pick output { min-width: 1.6rem; text-align: center; font-size: 1.4rem; font-weight: 800; } .square { display: grid; grid-template-columns: repeat(var(--n), 5px); gap: 2px; width: 70px; min-height: 5px; align-content: center; justify-content: center; } .square i { height: 5px; background: var(--c); }
+#ballot .btn { margin-top: 1.2rem; } .result { display: grid; gap: .55rem; align-content: start; } .cmp { display: grid; grid-template-columns: 9rem 1fr; gap: .2rem .8rem; align-items: center; } .cmp div { display: flex; align-items: center; gap: .5rem; } .cmp i { height: .6rem; width: calc(var(--p) * 2.4); max-width: 75%; border-radius: 0 0 0 0; background: var(--k); transition: width .8s cubic-bezier(.2, .8, .2, 1); } .cmp small { font-size: .9rem; }
+@media (min-width: 62rem) { .vote { grid-template-columns: 1fr 1.1fr 1.2fr; gap: 3rem; } }
+@media (max-width: 45rem) { .flow { grid-template-columns: 5rem 1fr; height: 32rem; } .bar { grid-template-columns: 4.200rem 1fr 3rem; } }

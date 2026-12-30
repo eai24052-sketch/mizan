@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزان | الموازنة المفتوحة</title>
+<meta name="description" content="أين تذهب أموال المحافظة، وأين تريدها أنت.">
+<meta name="theme-color" content="#24102F">
+<meta property="og:title" content="ميزان | الموازنة المفتوحة">
+<meta property="og:description" content="أين تذهب أموال المحافظة، وأين تريدها أنت.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<main>
+  <header class="intro"><h1>ميزان</h1><p class="lead"></p></header>
+  <section class="flow"><canvas role="img" aria-label="توزيع الموازنة على القطاعات"></canvas><div class="sectors"></div></section>
+  <section class="projects" data-in><h2></h2><div class="list"></div><p><a href="/api/projects.csv">نزّل بيانات كل المشاريع (CSV)</a></p></section>
+  <section class="vote" id="vote">
+    <div><h2>لو كان القرار لك</h2><p>عندك 100 نقطة. الصوت الأول لأي قطاع بنقطة، والصوتان بأربع، والثلاثة بتسع. هكذا يكلّفك الإصرار على قطاع واحد أكثر من الاهتمام بعدة قطاعات.</p><p class="credits" role="status"></p></div>
+    <form id="ballot"><div class="rows"></div><button class="btn">سجّل تصويتي</button></form>
+    <div class="result" aria-live="polite"></div>
+  </section>
+</main>
+<footer class="notice">
+  <p>موقع تجريبي من أعمال <a href="https://eai24052-sketch.github.io/cv/">مالك الاشتر مازن</a>، لا يمثل أي جهة رسمية. البيانات افتراضية وتتجدد يومياً، فلا تكتب معلومات شخصية حقيقية.</p>
+  <p><a href="/staff">دخول الموظفين</a> · <a href="https://github.com/eai24052-sketch/mizan">الكود على GitHub</a></p>
+</footer>
+</body>
+</html>
